@@ -4,7 +4,7 @@
 
 - 🌱 I’m currently learning **Hyperledger Caliper**
 
-- 👯 I’m looking to collaborate on **MERN and Next.js based projects**
+- 👯 I’m looking to collaborate on **React, Next.js and HyperLedger based projects**
 
 - 📫 How to reach me **aryanpokharkar88@gmail.com**
 
